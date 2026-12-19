@@ -12,13 +12,13 @@ section = st.sidebar.radio("Select Section",["Page Info","Profile"])
 
 if section == "Page Info":
 
-  st.sidebar.header("🤖 AI Interview Assistant")
+  st.sidebar.header(" AI Interview Assistant")
 
   st.sidebar.write("An AI-powered application designed to help students and professionals prepare for technical interviews.")
 
   st.sidebar.divider()
 
-  st.sidebar.subheader("📌 Features")
+  st.sidebar.subheader(" Features")
 
   st.sidebar.markdown("""
   - AI-generated interview questions
@@ -77,9 +77,9 @@ elif section == "Profile":
 
   st.sidebar.subheader("🎓 Academic Information")
 
-  st.sidebar.write("**Name:** Rahul G")
-  st.sidebar.write("**USN:** 1SV24AI031")
-  st.sidebar.write("**CGPA:** 8.5")
+  st.sidebar.write("**Name:** Rahul p")
+  st.sidebar.write("**USN:** 1SV24AI032")
+  st.sidebar.write("**CGPA:** 7.5")
   st.sidebar.write("**College:** Shridevi Institute of Engineering and Technology")
   st.sidebar.write("**University:** Visvesvaraya Technological University")
   st.sidebar.write("**Degree:** Bachelor of Engineering")
@@ -89,7 +89,7 @@ elif section == "Profile":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader("💻 Technical Skills")
+  st.sidebar.subheader(" Technical Skills")
 
   with st.sidebar.expander("Programming Languages"):
     st.markdown("""
