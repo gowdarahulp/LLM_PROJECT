@@ -31,7 +31,7 @@ if section == "Page Info":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader("🛠️ Technologies Used")
+  st.sidebar.subheader(" Technologies Used")
 
   st.sidebar.markdown("""
   - Python
@@ -54,14 +54,14 @@ if section == "Page Info":
   5. Click Generate.
   """)
 
-  st.sidebar.info("Developed by Rahul G")
+  st.sidebar.info("Developed by Rahul p")
   st.sidebar.caption("Version 1.0 | 2026")
 
 elif section == "Profile":
 
   st.sidebar.header("👨‍💻 Developer Profile")
 
-  st.sidebar.subheader("Rahul G")
+  st.sidebar.subheader("Rahul p")
 
   st.sidebar.write("Aspiring AI Engineer | Machine Learning Enthusiast | FinTech Developer")
 
@@ -177,7 +177,7 @@ elif section == "Profile":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader("🏆 Activities and Achievements")
+  st.sidebar.subheader(" Activities and Achievements")
 
   st.sidebar.markdown("""
   - Bengaluru Tech Summit 2026 presentation
@@ -190,7 +190,7 @@ elif section == "Profile":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader("🌟 Personal Strengths")
+  st.sidebar.subheader(" Personal Strengths")
 
   st.sidebar.markdown("""
   - Problem-solving
@@ -205,7 +205,7 @@ elif section == "Profile":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader("🎯 Career Objectives")
+  st.sidebar.subheader(" Career Objectives")
 
   st.sidebar.write("""
   To become an AI Engineer and Quantitative Developer specializing in Artificial Intelligence, Machine Learning, Generative AI and Financial Technology.
@@ -217,7 +217,7 @@ elif section == "Profile":
 
   st.sidebar.info("My Vision: To build innovative, intelligent and scalable AI technologies that transform finance and everyday life.")
 
-  st.sidebar.caption("Rahul G © 2026")
+  st.sidebar.caption("Rahul p © 2026")
 
 
 st.subheader("Interview Settings")
